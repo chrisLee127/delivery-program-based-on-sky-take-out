@@ -6,3 +6,10 @@ sky:
     database: sky_take_out
     username: root
     password: '050127Lyc'
+  alioss:
+    endpoint: oss-cn-hangzhou.aliyuncs.com
+    access-key-id: YOUR_ACCESS_KEY_ID_HERE
+    access-key-secret: YOUR_ACCESS_KEY_SECRET_HERE
+    bucket-name: take-out-storage1
+
+
