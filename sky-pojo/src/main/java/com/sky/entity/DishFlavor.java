@@ -28,4 +28,12 @@ public class DishFlavor implements Serializable {
     //口味数据list
     private String value;
 
+    public Long getDishId() {
+        return dishId;
+    }
+
+    public void setDishId(Long dishId) {
+        this.dishId = dishId;
+    }
+
 }
