@@ -11,5 +11,13 @@ sky:
     access-key-id: YOUR_ACCESS_KEY_ID_HERE
     access-key-secret: YOUR_ACCESS_KEY_SECRET_HERE
     bucket-name: take-out-storage1
+  redis:
+    host: localhost
+    port: 6379
+    #password: 050127
+    database: 10
+  wechat:
+    appid: wx1d93092313d109d4
+    secret: 32ad518aa65f949e43dba4468bd106e6
 
 
